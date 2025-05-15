@@ -52,3 +52,8 @@ Welcome to the portfolio wiki!
 - **Be professional but human**: no need for overly formal language, talk as you would to a curious recruiter or colleague.
 - **Active rather than passive**: “I designed”, “I implemented”, “I learned how to...” rather than “A solution was implemented...”.
 - **Showcase yourself without overselling**: demonstrate your involvement and autonomy, but remain humble about your skills if you're just starting out.
+
+# 4. Illustrations
+
+- Write clear, informative alternative text, so it can be displayed when opening images in full screen, in addition to screen readers.
+- Style : What it is (Maquette, Screen of the site), What it shows (Home page, project page) and How It's Useful (Showing responsive, dark mode, difficult feature, design choice...)
